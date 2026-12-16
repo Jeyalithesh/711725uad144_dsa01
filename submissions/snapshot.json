@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T07:44:56Z",
+  "generated_at": "2026-12-16T07:45:31Z",
   "installation_id": "7b44253a-d983-4a40-9994-d37844a4300b",
   "integrity_flags": [],
-  "log_head_hash": "69024c5272a924e12b86cc0748ad4069bf6296e92e9e33e50d7dc8e353f327d1",
-  "log_head_seq": 25,
-  "previous_commit": "ae4acc9eec2147f885a674af52669549e18f3044",
-  "previous_snapshot_hash": "e8d9cec7e11d66e192be208f7d28739a4e89bf658ba27e431f747d1378aef9ea",
+  "log_head_hash": "be409a943f3531e5e14a25ed205b9a57918b260ad11892f904d88ca864d7edb1",
+  "log_head_seq": 26,
+  "previous_commit": "ce17ed0d05c7e300911d7641dd950ab00930f67b",
+  "previous_snapshot_hash": "4b3e1ecf76ad853fb4143f7d05051e929a7e74240bfe317ee1dc313456a9d4a5",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "62124003-f632-4f40-ae69-de15b5b087ef",
+  "snapshot_id": "f27baf44-b603-44fe-ad5c-4fa5d0276836",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -190,9 +190,12 @@
           },
           {
             "activity_id": "m2-max-sum-k",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-pair-target",
@@ -237,7 +240,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 6,
+        "activities_passed": 7,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -611,7 +614,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 124
+    "xp_total": 132
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -619,6 +622,7 @@
     "work/m1-big-o-hashing/m1-two-sum.py",
     "work/m1-big-o-hashing/m1-valid-anagram.py",
     "work/m2-pointers-window/m2-fix-palindrome.py",
+    "work/m2-pointers-window/m2-max-sum-k.py",
     "work/m2-pointers-window/m2-valid-palindrome.py"
   ]
 }
