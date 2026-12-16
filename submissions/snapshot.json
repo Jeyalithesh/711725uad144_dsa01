@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:23:27Z",
+  "generated_at": "2026-12-16T08:38:00Z",
   "installation_id": "7b44253a-d983-4a40-9994-d37844a4300b",
   "integrity_flags": [],
-  "log_head_hash": "70d4532f22f8980501cd651b5deb17e08a933316778ed66777d76970394ee027",
-  "log_head_seq": 33,
-  "previous_commit": "d42328c8c81d0573b2f15a137e471d78190c11a4",
-  "previous_snapshot_hash": "a4705839dc2bdcb8272014ae05f6eddc41dbbc1defa09ed59cd90bde71183f29",
+  "log_head_hash": "a7be14e4cc4406e6347e0165ad53c51b0aab46b3fb0342057ad08a537488cb2a",
+  "log_head_seq": 44,
+  "previous_commit": "55a33f5587b795001e472fa6ecef4f0ae516f2b5",
+  "previous_snapshot_hash": "0d0e99df4c509c2c01e9c1fbf7f6287a00dec020048ce1cd02de4ea271ea311e",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7955b706-09f7-4799-851b-bc26cb3122cb",
+  "snapshot_id": "7a46c019-6f19-4a11-bd00-ebda2e297c92",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -250,7 +250,7 @@
         "activities_total": 12,
         "best_assessment": {
           "max": 7000,
-          "score": 4000
+          "score": 6000
         },
         "module_id": "m2-pointers-window"
       },
@@ -318,9 +318,12 @@
           },
           {
             "activity_id": "m3-real-life",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m3-valid-parentheses",
@@ -329,7 +332,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 0,
+        "activities_passed": 1,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m3-stack-queue"
@@ -623,7 +626,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 148
+    "xp_total": 160
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
